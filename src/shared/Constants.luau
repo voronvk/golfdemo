@@ -1,0 +1,37 @@
+local Constants = {
+	PLANE_Z = 0,
+
+	STOP_THRESHOLD = 1.0,
+	STOP_FRAMES = 5,
+	ROLLING_DRAG = 1.8,
+	GROUND_DRAG_SPEED = 10,
+
+	POWER_SCALE = 2.2,
+	MIN_POWER = 4,
+	MIN_PULL_STUDS = 0.8,
+	MAX_DRAG_STUDS = 22,
+	-- Máximo real con MAX_DRAG_STUDS al límite
+	MAX_POWER = 48.4,
+
+	CAMERA_OFFSET = Vector3.new(0, 5, 48),
+	CAMERA_STUDS_PER_PIXEL = 0.12,
+	CAMERA_RECENTER_SPEED = 0.1,
+	MAX_VIEW_PAN = Vector2.new(50, 35),
+
+	MAX_SHOT_DISTANCE_FROM_BALL = 30,
+
+	CUP_RADIUS = 2.5,
+
+	GRAVITY = 196.2,
+	MAX_BOUNCES = 6,
+	PREVIEW_RESTITUTION = 0.45,
+	PREVIEW_FRICTION = 0.3,
+	PREVIEW_DT = 1 / 120,
+	PREVIEW_MAX_TIME = 5,
+	PREVIEW_POINT_SPACING = 0.4,
+
+	BALL_SIZE = Vector3.new(1.2, 1.2, 1.2),
+	BALL_PHYSICS = PhysicalProperties.new(0.35, 0.5, 0.45, 1, 1),
+}
+
+return Constants
